@@ -1,0 +1,7 @@
+streamlit
+streamlit-webrtc
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-python-headless
+av
+requests
